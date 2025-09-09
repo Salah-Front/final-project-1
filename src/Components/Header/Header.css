@@ -1,0 +1,29 @@
+header {
+  background-color: rgba(255, 255, 0, 0.8); /* أصفر شفاف بنسبة 20% */
+  backdrop-filter: blur(10px); /* بلور للخلفية (اختياري) */
+  -webkit-backdrop-filter: blur(10px); /* دعم سفاري */
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  z-index: 999;
+}
+
+
+li{
+
+    font-weight: 500;
+    font-size: 20px;
+}
+
+ul li a:hover {
+color: red !important;
+transition: 0.5s;
+}
+h1{
+
+    font-weight: 600;
+}
+
+
+
